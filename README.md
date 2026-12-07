@@ -1,1 +1,9 @@
-# ai-video-formula
+# Best AI Video Formula for Animation — make.fun entry
+
+[![make.fun bounty](https://make.fun/badge/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804.svg)](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804)
+[![make.fun rank](https://make.fun/badge/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804/fanka5540/ai-video-formula/rank.svg)](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804)
+[![make.fun reward](https://make.fun/badge/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804/fanka5540/ai-video-formula/reward.svg)](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804)
+
+**LOCK-IT-FIRST FORMULA. TEMPLATE: '[NAME], [look], [fixed outfit], [action], [place], [camera], flat 2D anime, cel shading, same face as reference'. WORKFLOW: 1) character sheet first (front/side/back, 3 expressions); 2) one approved still per scene; 3) image-to-video from stills; 4) voice lines made once per character; 5) edit, one grade, export. TOOLS: Midjourney v6.1, Runway Gen-4, ElevenLabs, CapCut. SETTINGS: seed 4177 fixed throughout; stills 16:9; video 1080p, 24fps, motion strength 5, camera locked or slow push-in only. CHARACTER LOCK: the same sheet is attached to every prompt and the outfit sentence pasted word-for-word. SOUND LOCK: one ElevenLabs voice ID per character, all lines; SFX from one Pixabay library; one music track under all scenes at -18 dB. SCENE 1: 'MIO, 16, red hoodie, waves goodbye, station platform, slow push-in' plus sheet and seed. SCENE 2: 'MIO, 16, red hoodie, runs with a letter, same platform at dusk, tracking shot', same sheet, seed and voice.**
+
+Running `python3 main.py` writes the entry into `/output/entry.txt`; `generate.py` is identical; Python 3 standard library only.
